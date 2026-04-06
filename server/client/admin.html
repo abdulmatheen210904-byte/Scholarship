@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Student Scholarship Management System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="admin-page">
+    <header class="top-nav admin-top-nav">
+      <div class="nav-brand">Scholarship Admin Panel</div>
+      <nav>
+        <a href="#applications">Applications</a>
+      </nav>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <main class="dashboard-main admin-main">
+      <section class="panel admin-summary-panel">
+        <h2>Request Overview</h2>
+        <div class="admin-summary-grid">
+          <article class="admin-summary-card all">
+            <span>Total Requests</span>
+            <strong id="totalCount">0</strong>
+          </article>
+          <article class="admin-summary-card pending">
+            <span>Pending</span>
+            <strong id="pendingCount">0</strong>
+          </article>
+          <article class="admin-summary-card holding">
+            <span>Holding</span>
+            <strong id="holdingCount">0</strong>
+          </article>
+          <article class="admin-summary-card approved">
+            <span>Approved</span>
+            <strong id="approvedCount">0</strong>
+          </article>
+          <article class="admin-summary-card rejected">
+            <span>Rejected</span>
+            <strong id="rejectedCount">0</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="applications" class="panel">
+        <div class="admin-toolbar">
+          <h2>User Application Requests</h2>
+          <div class="admin-controls">
+            <select id="statusFilter">
+              <option value="All">All Status</option>
+              <option value="Pending">Pending</option>
+              <option value="Holding">Holding</option>
+              <option value="Approved">Approved</option>
+              <option value="Rejected">Rejected</option>
+            </select>
+            <button id="filterBtn">Apply Filter</button>
+          </div>
+        </div>
+
+        <div id="adminLoading" class="loader">Loading applications...</div>
+        <p id="adminMessage" class="message hidden"></p>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Student Name</th>
+                <th>Email</th>
+                <th>Student Details</th>
+                <th>Application Details</th>
+                <th>Request Details</th>
+                <th>Status</th>
+                <th>Documents</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminApplicationsBody"></tbody>
+          </table>
+        </div>
+
+        <p id="adminEmpty" class="empty hidden">No applications found.</p>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

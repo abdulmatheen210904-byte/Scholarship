@@ -1,0 +1,10 @@
+{
+  "name": "student-scholarship-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student Scholarship Management System full-stack app",
+  "scripts": {
+    "start": "node --no-deprecation server/app.js",
+    "dev": "node --no-deprecation server/app.js"
+  }
+}

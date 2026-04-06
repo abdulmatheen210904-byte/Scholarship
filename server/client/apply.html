@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apply for Scholarship | Scholarship Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-nav">
+      <div class="nav-brand">Scholarship Portal</div>
+      <nav>
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/applications.html">My Applications</a>
+      </nav>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <main class="dashboard-main">
+      <section class="panel">
+        <h2>Scholarship Application Form</h2>
+        <p class="subtext">Fill all required fields and upload all required documents to submit your application.</p>
+
+        <div id="applyMessage" class="message hidden"></div>
+
+        <form id="applicationForm" class="application-form" novalidate>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="studentName">Student Name</label>
+              <input id="studentName" name="studentName" type="text" required readonly />
+            </div>
+            <div class="form-group">
+              <label for="aadhaarNumber">Aadhaar Number</label>
+              <input id="aadhaarNumber" name="aadhaarNumber" type="text" required readonly />
+            </div>
+            <div class="form-group">
+              <label for="institutionName">Institution Name</label>
+              <input id="institutionName" name="institutionName" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="courseDegree">Course / Degree</label>
+              <input id="courseDegree" name="courseDegree" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="yearOfStudy">Year of Study</label>
+              <input id="yearOfStudy" name="yearOfStudy" type="text" required placeholder="e.g. 2nd Year" />
+            </div>
+            <div class="form-group">
+              <label for="annualFamilyIncome">Annual Family Income (INR)</label>
+              <input id="annualFamilyIncome" name="annualFamilyIncome" type="number" min="1" required />
+            </div>
+            <div class="form-group">
+              <label for="scholarshipName">Scholarship Name</label>
+              <input id="scholarshipName" name="scholarshipName" type="text" required readonly />
+            </div>
+            <div class="form-group">
+              <label for="category">Category</label>
+              <select id="category" name="category" required>
+                <option value="">Select Category</option>
+                <option value="General">General</option>
+                <option value="OBC">OBC</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bankAccountNumber">Bank Account Number</label>
+              <input id="bankAccountNumber" name="bankAccountNumber" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="ifscCode">IFSC Code</label>
+              <input id="ifscCode" name="ifscCode" type="text" required placeholder="e.g. SBIN0001234" />
+            </div>
+          </div>
+
+          <section class="upload-section">
+            <h3>Upload Documents</h3>
+            <p class="subtext">Accepted formats: PDF, JPG, PNG. Max size: 2MB each.</p>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="aadhaarCard">Aadhaar Card</label>
+                <input id="aadhaarCard" name="aadhaarCard" type="file" accept=".pdf,.jpg,.jpeg,.png" required />
+              </div>
+              <div class="form-group">
+                <label for="studentIdCard">Student ID Card</label>
+                <input id="studentIdCard" name="studentIdCard" type="file" accept=".pdf,.jpg,.jpeg,.png" required />
+              </div>
+              <div class="form-group">
+                <label for="marksheet">Marksheet</label>
+                <input id="marksheet" name="marksheet" type="file" accept=".pdf,.jpg,.jpeg,.png" required />
+              </div>
+              <div class="form-group">
+                <label for="passportPhoto">Passport Size Photo</label>
+                <input id="passportPhoto" name="passportPhoto" type="file" accept=".jpg,.jpeg,.png,.pdf" required />
+              </div>
+            </div>
+          </section>
+
+          <button id="submitApplicationBtn" type="submit">Submit Application</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="apply.js"></script>
+  </body>
+</html>

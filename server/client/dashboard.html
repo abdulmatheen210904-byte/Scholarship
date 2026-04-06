@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Student Scholarship Management System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-nav">
+      <div class="nav-brand">Scholarship Portal</div>
+      <nav>
+        <a href="#profile">Profile</a>
+        <a href="#scholarships">Scholarships</a>
+        <a href="/applications.html">My Applications</a>
+      </nav>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <main class="dashboard-main">
+      <section id="profile" class="panel">
+        <h2>My Profile</h2>
+        <div id="profileLoading" class="loader">Loading profile...</div>
+        <div id="profileGrid" class="profile-grid hidden"></div>
+      </section>
+
+      <section id="scholarships" class="panel">
+        <div class="scholarship-head">
+          <h2>Scholarships</h2>
+          <div class="controls">
+            <input id="searchInput" type="text" placeholder="Search scholarship by name..." />
+            <select id="categoryFilter">
+              <option value="All">All Categories</option>
+              <option value="Government">Government</option>
+              <option value="Private">Private</option>
+              <option value="Merit-based">Merit-based</option>
+              <option value="Need-based">Need-based</option>
+            </select>
+            <button id="searchBtn">Search</button>
+          </div>
+        </div>
+
+        <div id="scholarshipLoading" class="loader">Loading scholarships...</div>
+        <div id="scholarshipList" class="card-grid"></div>
+        <p id="emptyState" class="empty hidden">No scholarships found for this search.</p>
+      </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

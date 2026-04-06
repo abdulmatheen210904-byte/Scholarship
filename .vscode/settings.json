@@ -1,0 +1,12 @@
+{
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/.env": true,
+    "server/uploads/**": true,
+    "!server/uploads/.gitkeep": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "server/uploads/**": true
+  }
+}

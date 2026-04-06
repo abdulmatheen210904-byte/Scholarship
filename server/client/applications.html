@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Applications | Scholarship Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-nav">
+      <div class="nav-brand">Scholarship Portal</div>
+      <nav>
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/apply.html">Apply</a>
+      </nav>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <main class="dashboard-main">
+      <section class="panel">
+        <div class="list-head">
+          <h2>My Applications</h2>
+          <a class="apply-btn inline" href="/dashboard.html#scholarships">Apply for New Scholarship</a>
+        </div>
+        <div id="applicationsLoading" class="loader">Loading your applications...</div>
+        <div id="applicationCards" class="card-grid"></div>
+        <p id="applicationsEmpty" class="empty hidden">No applications yet. Apply from dashboard scholarships section.</p>
+      </section>
+    </main>
+
+    <script src="applications.js"></script>
+  </body>
+</html>

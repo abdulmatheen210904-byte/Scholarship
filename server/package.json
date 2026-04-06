@@ -1,0 +1,21 @@
+{
+  "name": "student-scholarship-management-system-server",
+  "version": "1.0.0",
+  "description": "Backend for Student Scholarship Management System",
+  "main": "app.js",
+  "scripts": {
+    "start": "node --no-deprecation app.js",
+    "dev": "nodemon --exec \"node --no-deprecation\" app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "multer": "^1.4.5-lts.1",
+    "mongoose": "^8.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
